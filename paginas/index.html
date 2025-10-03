@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Caminhada da Paz 2025</title>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Poppins:wght@600;800&display=swap" rel="stylesheet">
+  <style>
+    /* Reset */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Open Sans', sans-serif;
+      line-height: 1.7;
+      color: #333;
+      background: #fff;
+      overflow-x: hidden;
+    }
+    a { text-decoration: none; color: inherit; }
+    
+    /* Header com banner */
+    header {
+      position: relative;
+      width: 100%;
+      height: 380px;
+      background: url("https://images.unsplash.com/photo-1520975918318-7a4f39f7c78f?auto=format&fit=crop&w=1350&q=80") center/cover no-repeat;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      overflow: hidden;
+    }
+    header::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0,0,0,0.55);
+    }
+    header h1 {
+      position: relative;
+      font-family: 'Poppins', sans-serif;
+      font-size: 3rem;
+      text-align: center;
+      z-index: 1;
+      animation: fadeInDown 1.2s ease;
+    }
+    header h1 small {
+      display: block;
+      font-size: 1.2rem;
+      font-weight: 400;
+      margin-top: 0.5rem;
+    }
+
+    /* Navegação */
+    nav {
+      background: #2e7d32;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    nav ul {
+      max-width: 1100px;
+      margin: auto;
+      padding: 0.8rem;
+      display: flex;
+      justify-content: center;
+      list-style: none;
+    }
+    nav li { margin: 0 1rem; }
+    nav a {
+      color: white;
+      font-weight: 600;
+      padding: 0.4rem 0.7rem;
+      transition: 0.3s;
+    }
+    nav a:hover {
+      background: #1b5e20;
+      border-radius: 5px;
+    }
+
+    /* Container */
+    .container {
+      max-width: 1100px;
+      margin: auto;
+      padding: 3rem 1.5rem;
+      position: relative;
+    }
+
+    /* Formas geométricas decorativas */
+    .container::before,
+    .container::after {
+      content: "";
+      position: absolute;
+      border-radius: 50%;
+      z-index: -1;
+      opacity: 0.15;
+    }
+    .container::before {
+      width: 200px; height: 200px;
+      background: #2e7d32;
+      top: -80px; left: -80px;
+    }
+    .container::after {
+      width: 300px; height: 300px;
+      background: #66bb6a;
+      bottom: -100px; right: -100px;
+    }
+
+    section { margin-bottom: 4rem; }
+    section h2 {
+      font-family: 'Poppins', sans-serif;
+      font-size: 2.2rem;
+      margin-bottom: 1.5rem;
+      text-align: center;
+      background: linear-gradient(90deg, #2e7d32, #66bb6a);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: fadeIn 1.2s ease;
+    }
+    section p { margin-bottom: 1rem; text-align: justify; }
+
+    /* Galeria */
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+      gap: 1.2rem;
+      margin-top: 2rem;
+    }
+    .gallery img {
+      width: 100%;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+      transition: transform 0.3s;
+    }
+    .gallery img:hover { transform: scale(1.05); }
+
+    /* Contato */
+    #contato p { text-align: center; }
+
+    /* Footer */
+    footer {
+      background: #2e7d32;
+      color: white;
+      text-align: center;
+      padding: 2rem 1rem;
+      margin-top: 2rem;
+      position: relative;
+      overflow: hidden;
+    }
+    footer::before {
+      content: "";
+      position: absolute;
+      top: -50px; left: -50px;
+      width: 150px; height: 150px;
+      background: rgba(255,255,255,0.2);
+      border-radius: 50%;
+    }
+    footer::after {
+      content: "";
+      position: absolute;
+      bottom: -70px; right: -70px;
+      width: 180px; height: 180px;
+      background: rgba(255,255,255,0.15);
+      border-radius: 50%;
+    }
+
+    /* Animações */
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes fadeInDown {
+      from { opacity: 0; transform: translateY(-30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Responsivo */
+    @media (max-width: 768px) {
+      header { height: 250px; }
+      header h1 { font-size: 2rem; }
+      nav ul { flex-wrap: wrap; }
+      nav li { margin: 0.5rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>Caminhada da Paz 2025
+      <small>Por uma cultura da paz e pela Ecologia Integral</small>
+    </h1>
+  </header>
+
+  <!-- Navegação -->
+  <nav>
+    <ul>
+      <li><a href="#principal">Página Principal</a></li>
+      <li><a href="#sobre">Sobre o Evento</a></li>
+      <li><a href="#caminhada">Caminhada 2025</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul>
+  </nav>
+
+  <!-- Conteúdo -->
+  <div class="container">
+    <section id="principal">
+      <p>
+        Em 2025, com o tema "Por uma cultura da paz e pela Ecologia Integral", a Caminhada da Paz é um encontro organizado anualmente, com o objetivo de promover a paz em nossa região.  
+        Realizado na Zona Leste de São Paulo, na região do Jardim IV Centenário, o evento conta com a presença de toda a comunidade local para a promoção da paz, contando com intervenções artísticas, culturais, religiosas e musicais, que reforçam a união e a paz entre todos, independente de cor, religião, orientação sexual, idade ou sexo.
+      </p>
+    </section>
+
+    <section id="sobre">
+      <h2>Sobre o Evento</h2>
+      <p>1- O encontro, que teve início no ano de 2023, surgiu através da necessidade de abordar a violência na região e promover uma convivência pacífica entre os moradores...</p>
+      <p>2- As duas primeiras edições da Caminhada da Paz, sendo a primeira no dia 28 de Outubro de 2023, e a segunda edição no dia 28 de Setembro de 2024, seguiram um trajeto bastante parecido...</p>
+      <p>3- Participam do encontro algumas organizações sociais da região, como o CCP Santa Úrsula, o CEC Itápolis e o Instituto Mater Dei, espaços religiosos de todos os segmentos...</p>
+      <p>4- Durante toda a caminhada, são realizadas intervenções musicais, culturais e artísticas...</p>
+      <p>5- Neste ano, o encontro terá um trajeto um pouco menor, mas a comunidade continua presente e no objetivo de cultivar a paz...</p>
+      <p>6- Você está convidado para participar deste encontro... <strong>dizer NÃO para a violência e SIM para a paz</strong>.</p>
+
+      <div class="gallery">
+        <img src="https://images.unsplash.com/photo-1520975918318-7a4f39f7c78f?auto=format&fit=crop&w=1200&q=80" alt="Pessoas em caminhada pela paz">
+        <img src="https://images.unsplash.com/photo-1573495628363-55f769c71d70?auto=format&fit=crop&w=1200&q=80" alt="Comunidade unida pela paz">
+        <img src="https://images.unsplash.com/photo-1589994961359-0b6b20de7363?auto=format&fit=crop&w=1200&q=80" alt="Mãos em sinal de paz">
+        <img src="https://images.unsplash.com/photo-1590650043563-a0fcbf87f4a2?auto=format&fit=crop&w=1200&q=80" alt="Evento comunitário ao ar livre">
+      </div>
+    </section>
+
+    <section id="caminhada">
+      <h2>Caminhada 2025</h2>
+      <p>Você está convidado para participar deste encontro, que é de toda a comunidade...</p>
+      <p>Juntos e unidos, poderemos construir um futuro de esperança...</p>
+      <p>Vista a sua camiseta branca, traga seus familiares e amigos, e vamos juntos <strong>CAMINHAR PELA PAZ!</strong></p>
+    </section>
+
+    <section id="contato">
+      <h2>Contato</h2>
+      <p>Email: <a href="mailto:contato@caminhadadapaz.org.br">contato@caminhadadapaz.org.br</a></p>
+      <p>Telefone: (11) 9XXXX-XXXX</p>
+    </section>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Caminhada da Paz | Zona Leste – São Paulo</p>
+    <p>Desenvolvido por [Seu Nome ou Organização]</p>
+  </footer>
+
+</body>
+</html>
